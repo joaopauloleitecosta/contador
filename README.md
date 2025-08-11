@@ -26,3 +26,7 @@ O app possui duas telas:
 - Material 3
 
 ---
+
+## Screenshot
+![App Screenshot](https://github.com/joaopauloleitecosta/contador/blob/main/tela_inicio_contador.png)
+![App Screenshot](https://github.com/joaopauloleitecosta/contador/blob/main/historico_contador.png)
